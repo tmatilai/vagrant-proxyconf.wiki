@@ -7,7 +7,7 @@
 
 * A [released](https://rubygems.org/gems/vagrant-proxyconf) pre-relese version:
 ```
-vagrant plugin install --plugin-source http://rubygems.org/ --plugin-prerelease vagrant-proxyconf
+vagrant plugin install --plugin-source https://rubygems.org/ --plugin-prerelease vagrant-proxyconf
 ```
 * Development version from git repository:
 ```
