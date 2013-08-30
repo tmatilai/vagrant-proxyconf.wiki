@@ -1,1 +1,19 @@
-Welcome to the vagrant-proxyconf wiki!
+## Documentation
+
+* Latest release: http://tmatilai.github.io/vagrant-proxyconf/
+* Development version: https://github.com/tmatilai/vagrant-proxyconf#readme
+
+## Installing a pre-release version
+
+* A [released](https://rubygems.org/gems/vagrant-proxyconf) pre-relese version:
+```
+vagrant plugin install --plugin-source http://rubygems.org/ --plugin-prerelease vagrant-proxyconf
+```
+* Development version from git repository:
+```
+git clone https://github.com/tmatilai/vagrant-proxyconf.git
+cd vagrant-proxyconf
+bundle
+bundle exec rake build
+vagrant plugin install pkg/vagrant-proxyconf-*.gem
+```
