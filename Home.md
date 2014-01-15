@@ -13,8 +13,12 @@ vagrant plugin install --plugin-source https://rubygems.org/ --plugin-prerelease
 ```sh
 git clone https://github.com/tmatilai/vagrant-proxyconf.git
 cd vagrant-proxyconf
-[git checkout <branch>]
-bundle
-bundle exec rake build
-vagrant plugin install pkg/vagrant-proxyconf-*.gem
+
+# Optionally check out other than the master branch
+git checkout <branch>
+
+# If you don't have Ruby installed, you can use <path/to/vagrant>/embedded/bin/gem
+gem build vagrant-proxyconf.gemspec
+
+vagrant plugin install vagrant-proxyconf-*.gem
 ```
