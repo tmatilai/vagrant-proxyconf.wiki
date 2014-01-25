@@ -7,21 +7,21 @@
 
 * A [released](https://rubygems.org/gems/vagrant-proxyconf) pre-release version:
 
-```sh
-vagrant plugin install --plugin-source https://rubygems.org/ --plugin-prerelease vagrant-proxyconf
-```
+  ```sh
+  vagrant plugin install --plugin-source https://rubygems.org/ --plugin-prerelease vagrant-proxyconf
+  ```
 
 * Development version from git repository:
 
-```sh
-git clone https://github.com/tmatilai/vagrant-proxyconf.git
-cd vagrant-proxyconf
+  ```sh
+  git clone https://github.com/tmatilai/vagrant-proxyconf.git
+  cd vagrant-proxyconf
 
-# Optionally check out other than the master branch
-git checkout <branch>
+  # Optionally check out other than the master branch
+  git checkout <branch>
 
-# If you don't have Ruby installed, you can use <path/to/vagrant>/embedded/bin/gem
-gem build vagrant-proxyconf.gemspec
+  # If you don't have Ruby installed, you can use <path/to/vagrant>/embedded/bin/gem
+  gem build vagrant-proxyconf.gemspec
 
-vagrant plugin install vagrant-proxyconf-*.gem
-```
+  vagrant plugin install vagrant-proxyconf-*.gem
+  ```
