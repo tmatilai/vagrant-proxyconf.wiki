@@ -6,11 +6,13 @@
 ## Installing a pre-release version
 
 * A [released](https://rubygems.org/gems/vagrant-proxyconf) pre-release version:
+
 ```sh
 vagrant plugin install --plugin-source https://rubygems.org/ --plugin-prerelease vagrant-proxyconf
 ```
 
 * Development version from git repository:
+
 ```sh
 git clone https://github.com/tmatilai/vagrant-proxyconf.git
 cd vagrant-proxyconf
