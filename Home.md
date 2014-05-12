@@ -25,3 +25,8 @@
 
   vagrant plugin install vagrant-proxyconf-*.gem
   ```
+
+  Paths to Vagrant's embedded gem:
+  * Linux: `/opt/vagrant/embedded/bin/gem`
+  * OS X: `/Applications/Vagrant/embedded/bin/gem`
+  * Windows: `C:\HashiCorp\Vagrant\embedded\bin\gem`
