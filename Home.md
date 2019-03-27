@@ -20,7 +20,9 @@
   # Optionally check out other than the master branch
   git checkout <branch>
 
-  # If you don't have Ruby installed, you can use <path/to/vagrant>/embedded/bin/gem
+  # If you don't have Ruby installed, you can use <path/to/vagrant>/embedded/bin/gem>.
+  # If you have Docker you can use the Ruby image:
+  # docker run -it --rm -v ${PWD}:/usr/src/myapp -w /usr/src/myapp ruby:2.6 gem build vagrant-proxyconf.gemspec
   gem build vagrant-proxyconf.gemspec
 
   vagrant plugin install vagrant-proxyconf-*.gem
@@ -29,4 +31,3 @@
   Paths to Vagrant's embedded gem:
   * Linux: `/opt/vagrant/embedded/bin/gem`
   * OS X: `/Applications/Vagrant/embedded/bin/gem`
-  * Windows: `C:\HashiCorp\Vagrant\embedded\bin\gem`
